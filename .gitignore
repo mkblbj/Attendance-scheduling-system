@@ -1,0 +1,7 @@
+#env files
+node_modules
+.conda
+.bmad-core
+web-bundles
+.cursor
+.DS_Store
