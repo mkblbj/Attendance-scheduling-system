@@ -23,9 +23,11 @@
 | **Password Hashing** | passlib[bcrypt] | 1.7+ | 密码加密 | 安全的密码哈希,防彩虹表攻击 |
 | **Frontend HTTP Client** | Axios | 1.6+ | HTTP 请求库 | 功能丰富,拦截器支持,TypeScript 类型良好 |
 | **Frontend Routing** | React Router | 6.20+ | 前端路由 | React 标准路由库,支持动态路由和懒加载 |
+| **Internationalization (Frontend)** | i18next + react-i18next | 23.7+ / 14.0+ | 前端国际化 | 功能强大,支持中日英三语,使用中文作为翻译键 |
+| **Internationalization (Backend)** | 自定义翻译模块 | - | 后端国际化 | 纯 Python 实现,基于 JSON 翻译文件,支持中日英三语 |
 | **Date/Time Handling** | date-fns | 3.0+ (前端)<br/>python-dateutil | 2.8+ (后端) | 日期时间处理 | 轻量级,Tree-shakable,时区支持良好 |
 | **QR Code Generation** | qrcode (Python) | 7.4+ | 二维码生成 | 简单易用,生成静态二维码图片 |
-| **QR Code Scanning** | @capacitor-community/barcode-scanner | 4.0+ | 二维码扫描 | Capacitor 插件,支持 iOS/Android 摄像头扫描 |
+| **QR Code Scanning** | @capacitor/barcode-scanner | 2.0+ | 二维码扫描 | Capacitor 插件,支持 iOS/Android 摄像头扫描 |
 | **Excel Export** | openpyxl | 3.1+ | Excel 文件生成 | 纯 Python,功能完整,无需 Excel 安装 |
 | **PDF Export** | WeasyPrint | 60+ | PDF 文件生成 | HTML to PDF,支持 CSS 样式 |
 | **iCal Export** | icalendar | 5.0+ | iCalendar 格式生成 | 标准 RFC 5545 实现 |

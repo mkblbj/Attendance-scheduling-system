@@ -1,0 +1,14 @@
+.camera-test-page {
+  min-height: 100vh;
+  padding: 20px;
+  background: #f0f2f5;
+}
+
+body.qr-scanner-active {
+  background: transparent !important;
+}
+
+body.qr-scanner-active .camera-test-page {
+  visibility: hidden;
+}
+

@@ -18,6 +18,7 @@
 3.  根目录包含基础的配置文件（如 `package.json`、`tsconfig.base.json`、`.gitignore`）。
 4.  配置基础的代码格式化工具（如 Prettier）和 Linting 工具（如 ESLint），并在 CI 中验证。
 5.  能够成功执行 Monorepo 的安装命令（如 `npm install` 或 `yarn install`）。
+6.  **配置多语言支持（中日英三语），前端集成 i18next，后端实现翻译模块，代码中使用中文作为翻译键。**
 
 ---
 
@@ -33,22 +34,24 @@
 3.  后端服务可以通过 Monorepo 命令（例如 `npm run start:api`）成功启动。
 4.  成功访问 `/health` 端点并得到预期的 JSON 响应。
 5.  配置基础的后端环境变量读取（例如，通过 `.env` 文件）。
+6.  **实现后端多语言翻译模块，支持中日英三语，并创建 i18n 中间件自动从 Accept-Language 获取语言。**
 
 ---
 
 ### Story 1.3: 搭建 React 前端基础与欢迎页面
 
 **As a** 开发团队,
-**I want** 一个基础的 React 前端应用，包含基本的目录结构并能显示一个简单的“欢迎”页面,
+**I want** 一个基础的 React 前端应用，包含基本的目录结构并能显示一个简单的"欢迎"页面,
 **so that** 我们可以验证前端应用能正常构建和运行。
 
 **Acceptance Criteria:**
 1.  `apps/web` 包内初始化 React 项目结构（例如：`src/`, `public/`, 使用 Vite 或 Create React App 等工具）。
 2.  包含基础目录结构（例如：`src/components/`, `src/pages/`, `src/services/`）。
-3.  实现一个简单的根路由页面，显示 "欢迎使用智能排班系统" 文本。
+3.  实现一个简单的根路由页面，显示 "欢迎使用智能排班系统" 文本，**并支持语言切换（中日英）**。
 4.  前端应用可以通过 Monorepo 命令（例如 `npm run start:web`）成功启动并在浏览器中显示欢迎页面。
 5.  配置基础的前端环境变量读取（例如，通过 `.env` 文件）。
 6.  集成 Ant Design 基础库。
+7.  **集成 i18next 多语言支持，创建中日英翻译文件。**
 
 ---
 

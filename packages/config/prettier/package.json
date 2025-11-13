@@ -1,0 +1,7 @@
+{
+  "name": "@attendance/prettier-config",
+  "version": "0.1.0",
+  "private": true,
+  "main": ".prettierrc.json"
+}
+

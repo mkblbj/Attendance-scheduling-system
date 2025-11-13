@@ -1,0 +1,64 @@
+{
+  "操作成功": "Operation Successful",
+  "操作失败": "Operation Failed",
+  "创建成功": "Created Successfully",
+  "更新成功": "Updated Successfully",
+  "删除成功": "Deleted Successfully",
+  
+  "用户名或密码错误": "Invalid Username or Password",
+  "用户已存在": "User Already Exists",
+  "用户不存在": "User Not Found",
+  "注册成功": "Registration Successful",
+  "登录成功": "Login Successful",
+  "登出成功": "Logout Successful",
+  
+  "未授权": "Unauthorized",
+  "权限不足": "Insufficient Permissions",
+  "令牌无效": "Invalid Token",
+  "令牌已过期": "Token Expired",
+  
+  "参数错误": "Invalid Parameters",
+  "必填字段不能为空": "Required Field Cannot Be Empty",
+  "数据格式错误": "Invalid Data Format",
+  "邮箱格式不正确": "Invalid Email Format",
+  "密码长度至少6位": "Password Must Be At Least 6 Characters",
+  
+  "记录不存在": "Record Not Found",
+  "记录已存在": "Record Already Exists",
+  "无法删除正在使用的记录": "Cannot Delete Record In Use",
+  
+  "数据库错误": "Database Error",
+  "服务器内部错误": "Internal Server Error",
+  "服务暂时不可用": "Service Temporarily Unavailable",
+  
+  "打卡成功": "Clock In/Out Successful",
+  "打卡失败": "Clock In/Out Failed",
+  "无效的二维码": "Invalid QR Code",
+  "重复打卡": "Duplicate Clock Entry",
+  "考勤记录不存在": "Attendance Record Not Found",
+  
+  "班次已存在": "Shift Already Exists",
+  "班次不存在": "Shift Not Found",
+  "结束时间必须晚于开始时间": "End Time Must Be After Start Time",
+  
+  "分组已存在": "Group Already Exists",
+  "分组不存在": "Group Not Found",
+  
+  "排班生成中": "Schedule Generation In Progress",
+  "排班生成成功": "Schedule Generated Successfully",
+  "排班生成失败": "Schedule Generation Failed",
+  "交换班次成功": "Shifts Swapped Successfully",
+  "交换班次失败": "Shift Swap Failed",
+  "该时间段员工不可上班": "Employee Not Available During This Time",
+  
+  "报告生成成功": "Report Generated Successfully",
+  "报告生成失败": "Report Generation Failed",
+  "导出成功": "Export Successful",
+  "导出失败": "Export Failed",
+  
+  "文件上传成功": "File Uploaded Successfully",
+  "文件上传失败": "File Upload Failed",
+  "文件格式不支持": "File Format Not Supported",
+  "文件大小超出限制": "File Size Exceeds Limit"
+}
+
