@@ -16,8 +16,11 @@ class Settings(BaseSettings):
         "capacitor://localhost",
     ]
 
-    # Database
-    DATABASE_URL: str = "postgresql://user:password@localhost:5432/attendance_db"
+    # Database (MySQL with async support)
+    DATABASE_URL: str = "mysql+aiomysql://attendance_user:password@localhost:3306/attendance_db"
+    DATABASE_ECHO: bool = False  # 是否打印 SQL 语句
+    DATABASE_POOL_SIZE: int = 5
+    DATABASE_MAX_OVERFLOW: int = 10
 
     # Redis
     REDIS_URL: str = "redis://localhost:6379"
