@@ -1,35 +1,49 @@
 import React from 'react';
-import { Select } from 'antd';
+import { Dropdown } from 'antd';
+import type { MenuProps } from 'antd';
 import { GlobalOutlined } from '@ant-design/icons';
 import { useTranslation } from 'react-i18next';
-import { SUPPORTED_LANGUAGES, type SupportedLanguage } from '@/i18n';
 
-interface LanguageSwitcherProps {
-  style?: React.CSSProperties;
-  className?: string;
-}
-
-export const LanguageSwitcher: React.FC<LanguageSwitcherProps> = ({ style, className }) => {
+export const LanguageSwitcher: React.FC = () => {
   const { i18n } = useTranslation();
 
-  const handleChange = (lang: SupportedLanguage) => {
-    i18n.changeLanguage(lang);
+  const languageOptions: MenuProps['items'] = [
+    {
+      key: 'zh-CN',
+      label: '简体中文',
+      onClick: () => i18n.changeLanguage('zh-CN'),
+    },
+    {
+      key: 'en-US',
+      label: 'English',
+      onClick: () => i18n.changeLanguage('en-US'),
+    },
+    {
+      key: 'ja-JP',
+      label: '日本語',
+      onClick: () => i18n.changeLanguage('ja-JP'),
+    },
+  ];
+
+  const getCurrentLanguageLabel = () => {
+    switch (i18n.language) {
+      case 'zh-CN':
+        return '简体中文';
+      case 'en-US':
+        return 'English';
+      case 'ja-JP':
+        return '日本語';
+      default:
+        return '简体中文';
+    }
   };
 
   return (
-    <Select
-      value={i18n.language as SupportedLanguage}
-      onChange={handleChange}
-      style={{ width: 150, ...style }}
-      className={className}
-      suffixIcon={<GlobalOutlined />}
-    >
-      {Object.entries(SUPPORTED_LANGUAGES).map(([code, name]) => (
-        <Select.Option key={code} value={code}>
-          {name}
-        </Select.Option>
-      ))}
-    </Select>
+    <Dropdown menu={{ items: languageOptions, selectedKeys: [i18n.language] }} placement="bottomRight">
+      <span style={{ cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '4px' }}>
+        <GlobalOutlined />
+        <span>{getCurrentLanguageLabel()}</span>
+      </span>
+    </Dropdown>
   );
 };
-

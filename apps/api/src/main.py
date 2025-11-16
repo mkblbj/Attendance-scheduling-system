@@ -1,10 +1,19 @@
-from fastapi import FastAPI, Depends
+from fastapi import FastAPI, Depends, Request
 from fastapi.middleware.cors import CORSMiddleware
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy import text
 from .config.settings import settings
 from .config.database import get_db_session
 from .routes import auth
+import logging
+import time
+
+# 配置日志
+logging.basicConfig(
+    level=logging.INFO,
+    format='%(asctime)s - %(name)s - %(levelname)s - %(message)s'
+)
+logger = logging.getLogger(__name__)
 
 app = FastAPI(
     title=settings.APP_NAME,
@@ -13,6 +22,26 @@ app = FastAPI(
     redoc_url="/redoc",
     debug=settings.DEBUG,
 )
+
+# Request logging middleware
+@app.middleware("http")
+async def log_requests(request: Request, call_next):
+    start_time = time.time()
+    
+    # Log request
+    logger.info(f"→ {request.method} {request.url.path}")
+    
+    response = await call_next(request)
+    
+    # Log response
+    process_time = time.time() - start_time
+    logger.info(
+        f"← {request.method} {request.url.path} "
+        f"- Status: {response.status_code} "
+        f"- Time: {process_time:.3f}s"
+    )
+    
+    return response
 
 # CORS middleware
 app.add_middleware(

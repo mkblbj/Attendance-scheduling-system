@@ -6,6 +6,7 @@ node_modules/
 .bmad-core
 .cursor
 web-bundles
+.notepad
 
 # Testing
 coverage/

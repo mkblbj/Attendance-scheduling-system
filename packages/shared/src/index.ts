@@ -1,6 +1,5 @@
-// Types
+/**
+ * Shared package index
+ */
+
 export * from './types';
-
-// Constants
-export * from './constants';
-

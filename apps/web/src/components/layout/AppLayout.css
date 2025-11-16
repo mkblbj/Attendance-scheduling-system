@@ -1,0 +1,27 @@
+.logo {
+  transition: all 0.2s;
+}
+
+.ant-layout-sider-collapsed .logo {
+  font-size: 14px;
+}
+
+/* Scrollbar styling for sidebar */
+.ant-layout-sider::-webkit-scrollbar {
+  width: 6px;
+}
+
+.ant-layout-sider::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 3px;
+}
+
+.ant-layout-sider::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Content area */
+.ant-layout-content {
+  border-radius: 8px;
+}
+
