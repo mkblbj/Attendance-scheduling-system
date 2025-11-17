@@ -38,3 +38,38 @@ export interface AuthResponse {
   token_type?: string;
 }
 
+// User management types
+export interface CreateUserRequest {
+  username: string;
+  email: string;
+  password: string;
+  full_name: string;
+  phone?: string;
+  role: UserRole | string;
+}
+
+export interface UpdateUserRequest {
+  full_name?: string;
+  email?: string;
+  phone?: string;
+  role?: UserRole | string;
+  password?: string;
+  is_active?: boolean;
+}
+
+export interface UserListResponse {
+  items: User[];
+  total: number;
+  page: number;
+  size: number;
+  pages: number;
+}
+
+export interface FetchUsersParams {
+  skip?: number;
+  limit?: number;
+  search?: string;
+  role?: string;
+  is_active?: boolean;
+}
+

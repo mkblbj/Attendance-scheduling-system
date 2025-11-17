@@ -1,4 +1,51 @@
 {
-  "分组管理": "Group Management"
+  "分组管理": "Group Management",
+  "分组名称": "Group Name",
+  "描述": "Description",
+  "成员数": "Members",
+  "创建时间": "Created At",
+  "操作": "Actions",
+  
+  "添加分组": "Add Group",
+  "编辑分组": "Edit Group",
+  "删除分组": "Delete Group",
+  "管理成员": "Manage Members",
+  "编辑": "Edit",
+  "删除": "Delete",
+  "提交": "Submit",
+  "取消": "Cancel",
+  "确认": "Confirm",
+  "保存": "Save",
+  
+  "请输入分组名称": "Enter group name",
+  "请输入描述": "Enter description",
+  "搜索分组名称": "Search group name",
+  
+  "分组名称不能为空": "Group name is required",
+  "分组名称长度为1-100个字符": "Group name must be 1-100 characters",
+  "描述不能超过500个字符": "Description cannot exceed 500 characters",
+  
+  "创建分组成功": "Group created successfully",
+  "创建分组失败": "Failed to create group",
+  "更新分组成功": "Group updated successfully",
+  "更新分组失败": "Failed to update group",
+  "删除分组成功": "Group deleted successfully",
+  "删除分组失败": "Failed to delete group",
+  "确定要删除分组 {{name}} 吗？": "Are you sure you want to delete group {{name}}?",
+  "该分组有 {{count}} 个成员": "This group has {{count}} member(s)",
+  "添加成员成功": "Members added successfully",
+  "添加成员失败": "Failed to add members",
+  "移除成员成功": "Members removed successfully",
+  "移除成员失败": "Failed to remove members",
+  
+  "暂无分组": "No groups",
+  "暂无成员": "No members",
+  "共 {{total}} 个分组": "Total {{total}} group(s)",
+  "个成员": " member(s)",
+  
+  "选择成员": "Select Members",
+  "已选择": "Selected",
+  "可选成员": "Available Members",
+  "已加入成员": "Current Members",
+  "搜索用户": "Search users"
 }
-

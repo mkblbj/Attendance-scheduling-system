@@ -8,6 +8,8 @@ import { LoginPage } from './pages/LoginPage';
 import { DashboardPage } from './pages/DashboardPage';
 import { WelcomePage } from './pages/WelcomePage';
 import { CameraTestPage } from './pages/CameraTestPage';
+import { UserManagementPage } from './pages/UserManagementPage';
+import { GroupManagementPage } from './pages/GroupManagementPage';
 import { ProtectedRoute } from './components/auth/ProtectedRoute';
 import { AppLayout } from './components/layout/AppLayout';
 import './styles/globals.css';
@@ -37,6 +39,8 @@ function App() {
               <Route path="/dashboard" element={<DashboardPage />} />
               <Route path="/welcome" element={<WelcomePage />} />
               <Route path="/camera-test" element={<CameraTestPage />} />
+              <Route path="/admin/users" element={<UserManagementPage />} />
+              <Route path="/admin/groups" element={<GroupManagementPage />} />
             </Route>
           </Route>
         </Routes>
